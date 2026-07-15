@@ -1,0 +1,19 @@
+{
+  "listen_host": "0.0.0.0",
+  "listen_port": 5005,
+  "shared_token": "change-me-shared-secret",
+
+  "_comment": "Each combo must exactly match a Global Keybind you set in Discord (User Settings > Keybinds). Format follows the 'keyboard' Python library, e.g. 'ctrl+shift+m'.",
+  "hotkeys": {
+    "mute": "ctrl+shift+m",
+    "deafen": "ctrl+shift+k",
+    "disconnect": "ctrl+shift+x"
+  },
+
+  "_comment2": "Cree une app sur https://developer.spotify.com/dashboard, ajoute redirect_uri EXACTEMENT dans les parametres de l'app. Necessite un compte Spotify Premium pour le controle de lecture. Lance 'python spotify_setup.py' une fois avant de demarrer companion.py.",
+  "spotify": {
+    "client_id": "",
+    "client_secret": "",
+    "redirect_uri": "http://127.0.0.1:8888/callback"
+  }
+}

@@ -1,0 +1,7 @@
+pc-companion/config.json
+pc-companion/.cache-spotify
+pc-companion/__pycache__/
+pc-companion/*.pyc
+.pio/
+.vscode/
+*.log
